@@ -1,0 +1,7 @@
+name: astrbot_plugin_luogu_dailyacmfortune
+display_name: 洛谷运势
+desc: 洛谷运势生成和签到打卡
+version: v1.0.0
+author: Yangyuwuhan
+repo: https://github.com/Yangyuwuhan/astrbot_plugin_luogu_dailyacmfortune
+astrbot_version: ">=4.16"
